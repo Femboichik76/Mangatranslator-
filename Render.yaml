@@ -1,0 +1,12 @@
+
+services:
+  - type: web
+    name: manga-translator
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: OCR_SPACE_KEY
+        sync: false
